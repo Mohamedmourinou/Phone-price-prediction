@@ -1,0 +1,28 @@
+[
+  {
+    "parser": "regles",
+    "exact": 0.45,
+    "uses_f1": 0.85,
+    "same_top5": 0.6529761904761904,
+    "budget": 0.9,
+    "os": 0.825,
+    "brands": 0.975,
+    "excluded_brands": 0.95,
+    "uses": 0.8,
+    "flags": 0.975,
+    "min_storage_gb": 0.975
+  },
+  {
+    "parser": "llm",
+    "exact": 0.85,
+    "uses_f1": 0.9266666666666667,
+    "same_top5": 0.8675595238095237,
+    "budget": 0.95,
+    "os": 0.975,
+    "brands": 1.0,
+    "excluded_brands": 1.0,
+    "uses": 0.9,
+    "flags": 1.0,
+    "min_storage_gb": 1.0
+  }
+]

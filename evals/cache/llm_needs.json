@@ -1,0 +1,629 @@
+{
+ "02efd06b:Je cherche un téléphone avec une très bonne batterie et un bon appareil photo, moins de 400 euros": {
+  "budget_min": null,
+  "budget_max": 400.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 2,
+   "batterie": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un iPhone compact pour ma mère, pas trop cher": {
+  "budget_min": null,
+  "budget_max": 250.0,
+  "os": "ios",
+  "brands": [
+   "Apple"
+  ],
+  "excluded_brands": [],
+  "priorities": {
+   "compact": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:pour jouer à Genshin, budget autour de 600€, pas de Xiaomi": {
+  "budget_min": 540.0,
+  "budget_max": 660.0,
+  "os": "android",
+  "brands": [],
+  "excluded_brands": [
+   "Xiaomi"
+  ],
+  "priorities": {
+   "performance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Samsung avec la 5G entre 300 et 500 €": {
+  "budget_min": 300.0,
+  "budget_max": 500.0,
+  "os": "android",
+  "brands": [
+   "Samsung"
+  ],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": true,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je bosse sur des chantiers, il me faut un truc solide et étanche qui tient toute la journée": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "batterie": 3,
+   "resistance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": true,
+  "min_storage_gb": null
+ },
+ "02efd06b:Le meilleur appareil photo possible, le prix n'est pas un problème": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un petit téléphone léger qui rentre dans la poche, max 300 €": {
+  "budget_min": null,
+  "budget_max": 300.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "compact": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:je regarde beaucoup de séries dans le train, je veux un grand écran et une bonne autonomie, 500 balles max": {
+  "budget_min": null,
+  "budget_max": 500.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "batterie": 2,
+   "ecran": 2
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Téléphone pas cher pour mon fils de 12 ans, il va sûrement le faire tomber": {
+  "budget_min": null,
+  "budget_max": 250.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "resistance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un Google Pixel pour les photos": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": "android",
+  "brands": [
+   "Google"
+  ],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je veux payer sans contact avec mon téléphone et le recharger sans fil, budget 700 €": {
+  "budget_min": null,
+  "budget_max": 700.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": false,
+  "nfc": true,
+  "wireless_charging": true,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:haut de gamme Android, surtout pas Apple": {
+  "budget_min": 700.0,
+  "budget_max": null,
+  "os": "android",
+  "brands": [],
+  "excluded_brands": [
+   "Apple"
+  ],
+  "priorities": {},
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:j'ai besoin de beaucoup de stockage pour mes vidéos, au moins 512 Go": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": 512
+ },
+ "02efd06b:Un téléphone milieu de gamme avec un bel écran OLED": {
+  "budget_min": 250.0,
+  "budget_max": 600.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "ecran": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Pour mon père qui veut juste appeler et envoyer des SMS, le moins cher possible": {
+  "budget_min": null,
+  "budget_max": 250.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "batterie": 1,
+   "compact": 1
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:gamer, je veux le plus puissant, budget 1000€ et un écran qui monte à 144 Hz": {
+  "budget_min": null,
+  "budget_max": 1000.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "performance": 3,
+   "ecran": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je fais beaucoup de selfies et de stories Instagram, environ 350 euros": {
+  "budget_min": 280.0,
+  "budget_max": 420.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:OnePlus ou Motorola, moins de 450 €, une batterie qui dure deux jours": {
+  "budget_min": null,
+  "budget_max": 450.0,
+  "os": "android",
+  "brands": [
+   "OnePlus",
+   "Motorola"
+  ],
+  "excluded_brands": [],
+  "priorities": {
+   "batterie": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:un téléphone qui résiste à la piscine pour les vacances": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "resistance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": true,
+  "min_storage_gb": null
+ },
+ "02efd06b:iPhone récent avec un bon zoom pour photographier les concerts": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": "ios",
+  "brands": [
+   "Apple"
+  ],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je veux un smartphone rapide et fluide, pas de Huawei ni de Honor, 400€ maximum": {
+  "budget_min": null,
+  "budget_max": 400.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [
+   "Huawei",
+   "Honor"
+  ],
+  "priorities": {
+   "performance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un écran pas trop grand, je veux pouvoir l'utiliser d'une main": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "compact": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je cherche le meilleur rapport qualité prix sous 200 €": {
+  "budget_min": null,
+  "budget_max": 200.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Xiaomi avec 256 Go et la 5G, autour de 300 euros": {
+  "budget_min": 240.0,
+  "budget_max": 360.0,
+  "os": "android",
+  "brands": [
+   "Xiaomi"
+  ],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": true,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": 256
+ },
+ "02efd06b:Pour faire des vidéos 4K de mes randos en montagne, il faut que ça tienne la batterie et que ce soit robuste": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3,
+   "batterie": 3,
+   "resistance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un android pas trop cher mais avec du NFC pour le métro": {
+  "budget_min": null,
+  "budget_max": 250.0,
+  "os": "android",
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": false,
+  "nfc": true,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:telephone pr ma grand mere avec un gd ecran facile a lire": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "ecran": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je veux un pliable Samsung": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": "android",
+  "brands": [
+   "Samsung"
+  ],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Mon budget c'est 800 euros, je veux avant tout une autonomie énorme, la photo c'est secondaire": {
+  "budget_min": 800.0,
+  "budget_max": 800.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 1,
+   "batterie": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un téléphone pour le travail : appels, mails, Teams, et qui tienne la journée sans recharger": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "batterie": 3,
+   "performance": 1
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je joue à Call of Duty Mobile et je veux un écran fluide, entre 400 et 700 €": {
+  "budget_min": 400.0,
+  "budget_max": 700.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "performance": 2,
+   "ecran": 2
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Sony ou Google, compact avec un bon appareil photo": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": "android",
+  "brands": [
+   "Sony",
+   "Google"
+  ],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3,
+   "compact": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:J'ai cassé 3 écrans cette année, je veux quelque chose d'incassable à moins de 350 €": {
+  "budget_min": null,
+  "budget_max": 350.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "resistance": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Le plus léger possible, je cours avec mon téléphone": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "compact": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:N'importe quelle marque sauf Samsung, avec charge à induction": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [
+   "Samsung"
+  ],
+  "priorities": {},
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": true,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Je veux un bon téléphone polyvalent pour 500 €": {
+  "budget_min": null,
+  "budget_max": 500.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 1,
+   "batterie": 1,
+   "performance": 1,
+   "ecran": 1
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:Un iPhone avec 1 To de stockage": {
+  "budget_min": null,
+  "budget_max": null,
+  "os": "ios",
+  "brands": [
+   "Apple"
+  ],
+  "excluded_brands": [],
+  "priorities": {},
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": 1024
+ },
+ "02efd06b:Il me faut un appareil photo de folie pour la nuit et un écran magnifique, je mets jusqu'à 1200 €": {
+  "budget_min": null,
+  "budget_max": 1200.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 3,
+   "ecran": 3
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ },
+ "02efd06b:smartphone étanche avec la 5G pour moins de 300 euros": {
+  "budget_min": null,
+  "budget_max": 300.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "resistance": 3
+  },
+  "five_g": true,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": true,
+  "min_storage_gb": null
+ },
+ "02efd06b:Ma fille veut un téléphone pour TikTok et Snapchat, pas plus de 250 €": {
+  "budget_min": null,
+  "budget_max": 250.0,
+  "os": null,
+  "brands": [],
+  "excluded_brands": [],
+  "priorities": {
+   "photo": 2,
+   "batterie": 1,
+   "performance": 1,
+   "ecran": 1
+  },
+  "five_g": false,
+  "nfc": false,
+  "wireless_charging": false,
+  "water_resistant": false,
+  "min_storage_gb": null
+ }
+}
