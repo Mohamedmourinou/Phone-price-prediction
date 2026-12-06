@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-06",
+  "test": [
+    {
+      "model": "Prix médian du marché",
+      "median_abs_pct_error": 43.745732451834044,
+      "mean_abs_error_eur": 338.69653937947487,
+      "within_20_pct": 20.52505966587112,
+      "r2_log": 0.14219417291084002
+    },
+    {
+      "model": "Régression linéaire (Ridge)",
+      "median_abs_pct_error": 16.068874532185713,
+      "mean_abs_error_eur": 133.24838682378297,
+      "within_20_pct": 59.427207637231504,
+      "r2_log": 0.8412246188226088
+    },
+    {
+      "model": "Forêt aléatoire",
+      "median_abs_pct_error": 14.521407584355666,
+      "mean_abs_error_eur": 133.30906015142975,
+      "within_20_pct": 59.665871121718375,
+      "r2_log": 0.8202646188987479
+    },
+    {
+      "model": "LightGBM, erreur quadratique",
+      "median_abs_pct_error": 14.720420397024231,
+      "mean_abs_error_eur": 125.32784761574034,
+      "within_20_pct": 59.665871121718375,
+      "r2_log": 0.8504454619181272
+    },
+    {
+      "model": "LightGBM (retenu, sans le nom de la puce)",
+      "median_abs_pct_error": 14.218208482759836,
+      "mean_abs_error_eur": 124.76666837300085,
+      "within_20_pct": 62.64916467780429,
+      "r2_log": 0.8569611030658026
+    }
+  ],
+  "interval_log": [
+    -0.31743746756832925,
+    0.25802252734547465
+  ],
+  "importance": [
+    [
+      "fréquence du processeur",
+      0.161920355334983
+    ],
+    [
+      "poids",
+      0.11223809676255835
+    ],
+    [
+      "date de sortie",
+      0.09675235892665106
+    ],
+    [
+      "stockage",
+      0.06377985119012015
+    ],
+    [
+      "taille d'écran",
+      0.05791255068852388
+    ],
+    [
+      "marché",
+      0.05365797907450287
+    ],
+    [
+      "marque",
+      0.05026458013610324
+    ],
+    [
+      "batterie",
+      0.050145266493203
+    ],
+    [
+      "définition d'écran",
+      0.04497662727763771
+    ],
+    [
+      "mémoire vive",
+      0.03990831132185399
+    ],
+    [
+      "caméra frontale",
+      0.03986752971339449
+    ],
+    [
+      "zoom optique",
+      0.0357510379098608
+    ],
+    [
+      "capteur photo principal",
+      0.03345887508680035
+    ],
+    [
+      "charge sans fil",
+      0.03303657093292125
+    ],
+    [
+      "finesse de gravure",
+      0.024782687845277044
+    ],
+    [
+      "étanchéité (IP)",
+      0.02343088508397246
+    ],
+    [
+      "écran OLED",
+      0.015347507245165357
+    ],
+    [
+      "âge de la puce",
+      0.014589774084520273
+    ],
+    [
+      "nombre de caméras",
+      0.012913454860457276
+    ],
+    [
+      "fréquence d'écran",
+      0.01122783869718257
+    ],
+    [
+      "fabricant de la puce",
+      0.008428025229367768
+    ],
+    [
+      "NFC",
+      0.006959902364890003
+    ],
+    [
+      "5G",
+      0.003947720975752791
+    ],
+    [
+      "nombre de cœurs",
+      0.0036514015245723065
+    ],
+    [
+      "système",
+      0.0010508112397280057
+    ],
+    [
+      "résistance à l'eau",
+      0.0
+    ]
+  ]
+}
