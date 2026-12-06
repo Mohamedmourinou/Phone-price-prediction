@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    container_name: phones-api
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "8002:8000"
+    volumes:
+      # produced by: uv run python -m phones.parse && uv run python -m phones.train
+      - ./data:/srv/data:ro
+      - ./models:/srv/models:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  web:
+    build: ./web
+    container_name: phones-web
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "3002:80"

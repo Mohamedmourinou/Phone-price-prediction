@@ -1,0 +1,8 @@
+.env
+.venv
+data
+models
+web
+evals
+tests
+**/__pycache__
